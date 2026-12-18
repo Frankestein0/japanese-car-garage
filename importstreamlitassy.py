@@ -1,5 +1,5 @@
 import streamlit as st
-import request, json
+import requests, json
 
 services = ["pannelbeating", "painting", "mechanical repairs", "welding", "service maintenance", "consultation", "wiring"]
 system = ["Toyota", "Honda", "Nissan", "Mazda", "Mitsubishi", "Subaru", "Suzuki", "Isuzu"]
