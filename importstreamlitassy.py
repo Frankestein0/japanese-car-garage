@@ -16,7 +16,7 @@ if st.button("Book Service"):
     if name and phone and email and "@"  in email and "." in email:
         data = json.dumps({"access_key": "4cb0c543-132c-4466-9e12-5b18f9e773ea", "Subject": "New Garage Booking", "name": name, "phone": phone, "email": email, "service":  service_choice, "car_system": system_choice})
         try:
-            r = requests.post("https://formsubmitt.co/ajax/abdulmalikfrankestein@gmail.com", json=data)
+            r = requests.post("https://formsubmit.co/ajax/abdulmalikfrankestein@gmail.com", json=data)
             st.write(r.text)
             st.success("Booking confirmed! We will contact you shortly through SMS or  email.")
             st.write("Name:", name)
